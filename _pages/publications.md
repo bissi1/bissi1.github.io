@@ -239,6 +239,8 @@ In: <a href="https://wwwnc.cdc.gov/eid/article/21/2/14-1024_article" style="colo
 <div class="square-bullets">
 <ul>
 
+<li>[R13] B. Singh, C. Ritter. "Practical Lagrangian bounding for chance-constrained optimization under finite computational budgets".</li>
+
 <li>[R12] Shajeeb, J. Jacob, B. Singh, A. Krishnamoorthy. "Product-form queueing-inventory systems with two types of negative customers".</li>
 
 <li>[R11] S. Zeller, B. Singh, S. Rebennack. "Action sparsity in Markov decision processes and stochastic dynamic programming: SAA-guided policy pre-training and pumped-hydro bidding".</li>
