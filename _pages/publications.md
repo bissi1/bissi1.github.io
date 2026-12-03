@@ -28,7 +28,7 @@ B. Singh. <em>Optimization and Data-Driven Decision-Making: From Deterministic t
 In: <a href="https://pubsonline.informs.org/journal/ited" style="color: #0066cc; text-decoration: none;"><i>INFORMS Transactions on Education</i></a> (to appear) </li>
 
 <li>[38] B. Singh. "An analytical reading of The Asura Way".<br>
-In: <a href="https://pubsonline.informs.org/toc/ijaa/0/0/" style="color: #0066cc; text-decoration: none;"><i>INFORMS Journal on Applied Analytics</i></a> (to appear) </li>
+In: <a href="https://pubsonline.informs.org/doi/10.1287/inte.2026.0410" style="color: #0066cc; text-decoration: none;"><i>INFORMS Journal on Applied Analytics</i></a> </li>
 
 <li>[37] B. Singh. "On the resolution of ties in fair convex allocation problems".<br>
 In: <a href="https://journalofconvexanalysis.com/articles/jca34036/" style="color: #0066cc; text-decoration: none;"><i>Journal of Convex Analysis</i></a></li>
