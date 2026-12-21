@@ -242,21 +242,21 @@ In: <a href="https://wwwnc.cdc.gov/eid/article/21/2/14-1024_article" style="colo
 <div class="square-bullets">
 <ul>
 
-<li>[R13] B. Singh, C. Ritter. "Practical Lagrangian bounding for chance-constrained optimization under finite computational budgets".</li>
+<li>[R11] B. Singh, C. Ritter. "Practical Lagrangian bounding for chance-constrained optimization under finite computational budgets".</li>
 
-<li>[R12] Shajeeb, J. Jacob, B. Singh, A. Krishnamoorthy. "Product-form queueing-inventory systems with two types of negative customers".</li>
+<li>[R10] S. Zeller, B. Singh, S. Rebennack. "Action sparsity in Markov decision processes and stochastic dynamic programming: SAA-guided policy pre-training and pumped-hydro bidding".</li>
 
-<li>[R11] S. Zeller, B. Singh, S. Rebennack. "Action sparsity in Markov decision processes and stochastic dynamic programming: SAA-guided policy pre-training and pumped-hydro bidding".</li>
+<li>[R9] Y. Cheng, Z. Deng, P. Wang, B. Singh. "Optimal procurement auctions in dynamic stochastic environments". <a href="https://tinyurl.com/bdzk4yrk" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
-<li>[R10] Y. Cheng, Z. Deng, P. Wang, B. Singh. "Optimal procurement auctions in dynamic stochastic environments". <a href="https://tinyurl.com/bdzk4yrk" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
+<li>[R8] M. Hendrych, M. Kopa, B. Singh. "Fairness axioms and stochastic bilevel optimization in vaccine reimbursement allocation".</li>
 
-<li>[R9] M. Hendrych, M. Kopa, B. Singh. "Fairness axioms and stochastic bilevel optimization in vaccine reimbursement allocation".</li>
+<li>[R7] B. Singh. "Supermodularity, curvature, and convex relaxations in a class of quadratic binary optimization problems". <a href="https://optimization-online.org/?p=32538" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
-<li>[R8] B. Singh. "Supermodularity, curvature, and convex relaxations in a class of quadratic binary optimization problems". <a href="https://optimization-online.org/?p=32538" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
+<li>[R6] P. Bharati, V. Laha, B. Singh. "Robust optimality for nonsmooth mathematical programs with equilibrium constraints under data uncertainty". <a href="https://optimization-online.org/?p=32915" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
-<li>[R7] P. Bharati, V. Laha, B. Singh. "Robust optimality for nonsmooth mathematical programs with equilibrium constraints under data uncertainty". <a href="https://optimization-online.org/?p=32915" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
+<li>[R6] A. Thoma, E. Papadaki, B. Singh. "From coding assistant to reasoning partner? GenAI in the modeling phase of operations research (OR) education". <a href="https://tinyurl.com/2vyhbxst" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
-<li>[R5] A. Thoma, E. Papadaki, B. Singh. "From coding assistant to reasoning partner? GenAI in the modeling phase of operations research (OR) education". <a href="https://tinyurl.com/2vyhbxst" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
+<li>[R5] Shajeeb, J. Jacob, B. Singh, A. Krishnamoorthy. "Product-form queueing-inventory systems with two types of negative customers".</li>
 
 <li>[R4] A. Saifutdinova, S. Reshetnikova<sup>(*)</sup>, B. Singh. "Optimizing petroleum distribution in the Volga-Urals: The case of Bashkirnefteprodukt".</li>
 
