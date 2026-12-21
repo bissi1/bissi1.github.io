@@ -24,6 +24,9 @@ B. Singh. <em>Optimization and Data-Driven Decision-Making: From Deterministic t
 
 <div class="square-bullets">
 <ul>
+<li>[40] M. Jaidee<sup>(*)</sup>, B. Singh. "Measuring the economic value of wind–solar complementarity in Europe using chance constraints". <br>
+In: <a href="https://www.sciencedirect.com/journal/euro-journal-on-computational-optimization" style="color: #0066cc; text-decoration: none;"><i>EURO Journal on Computational Optimization</i></a> (to appear) </li>
+
 <li>[39] P. Sarda<sup>(*)</sup>, B. Singh. "Denomination: A sequential placement puzzle for teaching integer programming".<br>
 In: <a href="https://pubsonline.informs.org/journal/ited" style="color: #0066cc; text-decoration: none;"><i>INFORMS Transactions on Education</i></a> (to appear) </li>
 
@@ -252,8 +255,6 @@ In: <a href="https://wwwnc.cdc.gov/eid/article/21/2/14-1024_article" style="colo
 <li>[R8] B. Singh. "Supermodularity, curvature, and convex relaxations in a class of quadratic binary optimization problems". <a href="https://optimization-online.org/?p=32538" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
 <li>[R7] P. Bharati, V. Laha, B. Singh. "Robust optimality for nonsmooth mathematical programs with equilibrium constraints under data uncertainty". <a href="https://optimization-online.org/?p=32915" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
-
-<li>[R6] M. Jaidee<sup>(*)</sup>, B. Singh. "Measuring the economic value of wind–solar complementarity in Europe using chance constraints". <a href="https://optimization-online.org/?p=31844" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
 <li>[R5] A. Thoma, E. Papadaki, B. Singh. "From coding assistant to reasoning partner? GenAI in the modeling phase of operations research (OR) education". <a href="https://tinyurl.com/2vyhbxst" style="color: #0066cc; text-decoration: none;">Preprint</a></li>
 
