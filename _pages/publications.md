@@ -30,10 +30,8 @@ In: <a href="https://www.sciencedirect.com/journal/euro-journal-on-computational
 <li>[39] P. Sarda<sup>(*)</sup>, B. Singh. "Denomination: A sequential placement puzzle for teaching integer programming".<br>
 In: <a href="https://pubsonline.informs.org/journal/ited" style="color: #0066cc; text-decoration: none;"><i>INFORMS Transactions on Education</i></a> (to appear) </li>
 
-<li>[38] B. Singh. "An analytical reading of The Asura Way".<br>
-In: <a href="https://pubsonline.informs.org/doi/10.1287/inte.2026.0410" style="color: #0066cc; text-decoration: none;"><i>INFORMS Journal on Applied Analytics</i></a> </li>
 
-<li>[37] B. Singh. "On the resolution of ties in fair convex allocation problems".<br>
+<li>[38] B. Singh. "On the resolution of ties in fair convex allocation problems".<br>
 In: <a href="https://journalofconvexanalysis.com/articles/jca34036/" style="color: #0066cc; text-decoration: none;"><i>Journal of Convex Analysis</i></a></li>
 
 </ul>
@@ -43,6 +41,9 @@ In: <a href="https://journalofconvexanalysis.com/articles/jca34036/" style="colo
 
 <div class="square-bullets">
 <ul>
+
+<li>[37] B. Singh. "An analytical reading of The Asura Way".<br>
+In: <a href="https://pubsonline.informs.org/doi/10.1287/inte.2026.0410" style="color: #0066cc; text-decoration: none;"><i>INFORMS Journal on Applied Analytics</i></a> </li>
 
 <li>[36] M. Jaidee<sup>(*)</sup>, Z. Sun<sup>(*)</sup>, S. Singh, T. Nguyen<sup>(*)</sup>, B. Singh. "Optimizing Household Waste Recycling Centre network reorganization in Hampshire".<br>
 In: <a href="https://onlinelibrary.wiley.com/doi/10.1002/net.70056" style="color: #0066cc; text-decoration: none;"><i>Networks</i></a></li>
