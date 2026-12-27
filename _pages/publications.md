@@ -25,7 +25,7 @@ B. Singh. <em>Optimization and Data-Driven Decision-Making: From Deterministic t
 <div class="square-bullets">
 <ul>
 <li>[40] M. Jaidee<sup>(*)</sup>, B. Singh. "Measuring the economic value of wind–solar complementarity in Europe using chance constraints". <br>
-In: <a href="https://www.sciencedirect.com/journal/euro-journal-on-computational-optimization" style="color: #0066cc; text-decoration: none;"><i>EURO Journal on Computational Optimization</i></a> (to appear) </li>
+In: <a href="https://www.sciencedirect.com/science/article/pii/S2192440626000304" style="color: #0066cc; text-decoration: none;"><i>EURO Journal on Computational Optimization</i></a> </li>
 
 <li>[39] P. Sarda<sup>(*)</sup>, B. Singh. "Denomination: A sequential placement puzzle for teaching integer programming".<br>
 In: <a href="https://pubsonline.informs.org/journal/ited" style="color: #0066cc; text-decoration: none;"><i>INFORMS Transactions on Education</i></a> (to appear) </li>
